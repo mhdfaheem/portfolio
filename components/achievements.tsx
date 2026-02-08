@@ -44,12 +44,7 @@ export default function Achievements() {
     },
   ];
 
-  const proficiency = [
-    { area: 'Cloud Architecture & Design', level: 90 },
-    { area: 'Cloud Platforms (AWS / CloudStack / OpenStack)', level: 85 },
-    { area: 'Networking, Storage & Databases', level: 80 },
-    { area: 'DevOps, Automation & CI/CD', level: 75 },
-  ];
+
 
   return (
     <section id="achievements" className="min-h-screen flex items-center justify-center py-20 px-4 sm:px-6 lg:px-8 bg-muted/30">
@@ -97,26 +92,7 @@ export default function Achievements() {
           })}
         </div>
 
-        {/* Proficiency Levels */}
-        <div className="mb-12">
-          <h3 className="text-2xl font-bold text-primary mb-6">Proficiency Levels</h3>
-          <div className="space-y-6">
-            {proficiency.map((skill, index) => (
-              <div key={index}>
-                <div className="flex justify-between mb-2">
-                  <span className="text-foreground font-medium">{skill.area}</span>
-                  <span className="text-accent">{skill.level}%</span>
-                </div>
-                <div className="h-2 bg-muted rounded-full overflow-hidden">
-                  <div
-                    className="h-full bg-primary transition-all duration-1000 ease-out"
-                    style={{ width: `${skill.level}%` }}
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
+
 
         {/* Highlights Section */}
         <div className="bg-gradient-to-r from-accent/5 to-accent/10 border border-accent/20 rounded-lg p-8">
